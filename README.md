@@ -1,4 +1,4 @@
-# 🌱 Garden Kim's Semiconductor Design Log
+# Gacheon 202437150 김정원
 
 **가천대학교 반도체설계학과 2026학번 김정원(가든킴)의 반도체 설계 작업 기록**
 
